@@ -136,6 +136,13 @@ export default defineConfig({
     lastUpdated: true,
     // GitHub Pages serves files, not routes: links keep their .html suffix.
     cleanUrls: false,
+    // Writes sitemap.xml next to the pages, so a crawler finds every language of every page.
+    // `site.url` already carries the GitHub Pages base path, which VitePress does not add here.
+    sitemap: {
+        hostname: site.url,
+        // The site root only redirects to the default language; it is not a page of its own.
+        transformItems: (items) => items.filter((item) => item.url !== ""),
+    },
     head: [
         // The amber cat stays visible on a light tab bar; the add-on's own PNG is the fallback.
         ["link", {rel: "icon", type: "image/svg+xml", href: `${site.base}cats-amber.svg`}],
