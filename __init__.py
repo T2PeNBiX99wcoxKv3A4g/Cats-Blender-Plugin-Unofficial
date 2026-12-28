@@ -1,6 +1,6 @@
 # MIT License
 
-CATS_VERSION = "5.9.0"
+CATS_VERSION = "5.9.1"
 dev_branch = False
 
 import os

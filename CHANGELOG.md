@@ -1,5 +1,16 @@
 # Changelog
 
+## [5.9.1](https://github.com/T2PeNBiX99wcoxKv3A4g/Cats-Blender-Plugin-Unofficial/compare/v5.9.0..v5.9.1) - 2026-12-28
+
+### 🐛 Bug Fixes
+
+- Update in-plugin wiki links to current docs URLs - ([6747573](https://github.com/T2PeNBiX99wcoxKv3A4g/Cats-Blender-Plugin-Unofficial/commit/67475735fa7e46b815a71b6141b15c09552c262f))
+
+### Action
+
+- Update version in `blender_manifest.toml` and update `CHANGELOG.md` - ([06b263b](https://github.com/T2PeNBiX99wcoxKv3A4g/Cats-Blender-Plugin-Unofficial/commit/06b263b30cd6e2e9b9fe21d5e4e0a4a70e10ed5c))
+
+
 ## [5.9.0](https://github.com/T2PeNBiX99wcoxKv3A4g/Cats-Blender-Plugin-Unofficial/compare/v5.8.2..v5.9.0) - 2026-12-28
 
 ### ⛰️  Features
