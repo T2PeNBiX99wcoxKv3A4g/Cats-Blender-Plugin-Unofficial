@@ -1,5 +1,42 @@
 # Changelog
 
+## [5.9.0](https://github.com/T2PeNBiX99wcoxKv3A4g/Cats-Blender-Plugin-Unofficial/compare/v5.8.2..v5.9.0) - 2026-12-28
+
+### ⛰️  Features
+
+- *(site)* Serve the Search Console verification file - ([a3361b3](https://github.com/T2PeNBiX99wcoxKv3A4g/Cats-Blender-Plugin-Unofficial/commit/a3361b33b9210b4a7e91b12a1864e911882f0e88))
+- *(site)* Generate a sitemap for search engines - ([a018727](https://github.com/T2PeNBiX99wcoxKv3A4g/Cats-Blender-Plugin-Unofficial/commit/a018727af1a034177df04ef27536b6fc3b68e2ab))
+- *(site)* Give the site its own logo, landing page and a shorter nav - ([d0598f0](https://github.com/T2PeNBiX99wcoxKv3A4g/Cats-Blender-Plugin-Unofficial/commit/d0598f08b10a19be01dadb55e5a233e6c2433436))
+- *(site)* Rebuild the documentation site on VitePress - ([1d31986](https://github.com/T2PeNBiX99wcoxKv3A4g/Cats-Blender-Plugin-Unofficial/commit/1d31986daa7ef3597801641035d76a0ab7d9782b))
+- *(site)* Add documentation search, page animations and a wider layout - ([6cd8f34](https://github.com/T2PeNBiX99wcoxKv3A4g/Cats-Blender-Plugin-Unofficial/commit/6cd8f3423b9ab8874ccf565c813a59709e31e60a))
+- Add setting to disable export optimization warnings - ([103e8c3](https://github.com/T2PeNBiX99wcoxKv3A4g/Cats-Blender-Plugin-Unofficial/commit/103e8c30a670e7db2f8d740ac26c9bb54cd84b46))
+
+### 🐛 Bug Fixes
+
+- *(site)* Grant packages: read to the shared Pages workflow - ([74e381c](https://github.com/T2PeNBiX99wcoxKv3A4g/Cats-Blender-Plugin-Unofficial/commit/74e381caa2982f571e6a32a120068d8ec73599f9))
+- *(site)* Repair the phone layout of the top bar, navigation and search - ([23916e4](https://github.com/T2PeNBiX99wcoxKv3A4g/Cats-Blender-Plugin-Unofficial/commit/23916e46dd4f841b9cd62501d9d54e213f15216c))
+- *(site)* Stop the sidebar hover shift from adding a scrollbar - ([6e77356](https://github.com/T2PeNBiX99wcoxKv3A4g/Cats-Blender-Plugin-Unofficial/commit/6e773567ff7dbffee7ea3959df219db6e3bb9595))
+
+### 🚜 Refactor
+
+- *(site)* Use standard language codes for the documentation folders - ([6d15ae0](https://github.com/T2PeNBiX99wcoxKv3A4g/Cats-Blender-Plugin-Unofficial/commit/6d15ae0f869ad435ff20fcd38c6fd547c966ba86))
+- *(site)* Move the styles to Sass and styled-components - ([bc15e79](https://github.com/T2PeNBiX99wcoxKv3A4g/Cats-Blender-Plugin-Unofficial/commit/bc15e79b54335c697de241b5a5c1833ca2bf17c3))
+
+### 🎨 Styling
+
+- Remove custom docs layout overrides - ([b98cd00](https://github.com/T2PeNBiX99wcoxKv3A4g/Cats-Blender-Plugin-Unofficial/commit/b98cd002f3a3394a5ab26bfcb98b3a03bbc2b27c))
+
+### ⚙️ Miscellaneous Tasks
+
+- *(dependabot)* Align the auto-merge caller with the shared definition - ([d54a7b0](https://github.com/T2PeNBiX99wcoxKv3A4g/Cats-Blender-Plugin-Unofficial/commit/d54a7b0088461fceab75c8bba706dc55cf03c964))
+- Keep workflow-only pushes out of the release trigger - ([514f717](https://github.com/T2PeNBiX99wcoxKv3A4g/Cats-Blender-Plugin-Unofficial/commit/514f717d5a950274110438dd5a427a8e75a0c5c4))
+- Build and deploy the site through the shared Pages workflow - ([2c312ca](https://github.com/T2PeNBiX99wcoxKv3A4g/Cats-Blender-Plugin-Unofficial/commit/2c312ca7ecec09011abf26581d95fb30a2609b38))
+
+### Action
+
+- Update version in `blender_manifest.toml` and update `CHANGELOG.md` - ([93a184d](https://github.com/T2PeNBiX99wcoxKv3A4g/Cats-Blender-Plugin-Unofficial/commit/93a184d69e196e1f9d9d99ad9a607faff2599b3b))
+
+
 ## [5.8.2](https://github.com/T2PeNBiX99wcoxKv3A4g/Cats-Blender-Plugin-Unofficial/compare/v5.8.1..v5.8.2) - 2026-11-23
 
 ### 🐛 Bug Fixes
