@@ -36,6 +36,7 @@ settings_timer_started_at = None
 # Settings name = [Default Value, Require Blender Restart]
 settings_default = OrderedDict()
 settings_default['embed_textures'] = [False, False]
+settings_default['show_export_warnings'] = [True, False]
 settings_default['ui_lang'] = ["auto", False]
 # Translation backend selection + credentials. Stored globally (not per-blend)
 # so API keys never end up inside a .blend file. See tools/translation_providers.py.
@@ -607,6 +608,12 @@ def update_settings_core(self, context):
 
 def get_embed_textures():
     return settings_data.get('embed_textures')
+
+
+def get_show_export_warnings():
+    if not settings_data:
+        return True
+    return settings_data.get('show_export_warnings', True)
 
 
 def get_ui_lang():

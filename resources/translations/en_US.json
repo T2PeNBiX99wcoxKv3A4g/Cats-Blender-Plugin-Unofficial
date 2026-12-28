@@ -823,6 +823,8 @@
         "Scene.show_mmd_tabs.desc": "Allows you to hide/show the mmd_tools_local tabs \"MMD\" and \"Misc\"",
         "Scene.embed_textures.label": "Embed Textures on Export",
         "Scene.embed_textures.desc": "Enable this to embed the texture files into the FBX file upon export.\nUnity will automatically extract these textures and put them into a separate folder.\nThis might not work for everyone and it increases the file size of the exported FBX file",
+        "Scene.show_export_warnings.label": "Show Export Warnings",
+        "Scene.show_export_warnings.desc": "Show the optimization warning window when exporting a model.\nDisable this to export directly without the warning every time.",
         "Scene.translation_service.label": "Translation Service",
         "Scene.translation_service.desc": "The internal dictionary is always applied first. This choice only decides which online service (if any) fills in the parts the dictionary can't translate",
         "Scene.translation_service.internal.label": "Internal Dictionary Only",

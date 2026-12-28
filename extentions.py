@@ -757,6 +757,13 @@ def _register_properties():
         update=Settings.update_settings
     )
 
+    Scene.show_export_warnings = BoolProperty(
+        name=t('Scene.show_export_warnings.label'),
+        description=t('Scene.show_export_warnings.desc'),
+        default=True,
+        update=Settings.update_settings
+    )
+
     # Translation backend selection + credentials (persisted globally via Settings)
     Scene.translation_service = EnumProperty(
         name=t('Scene.translation_service.label'),

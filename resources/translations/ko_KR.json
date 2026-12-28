@@ -638,6 +638,8 @@
         "Scene.merge_bone.label": "통합할 부분",
         "Scene.show_mmd_tabs.label": "mmd_tools_local 탭 보이기",
         "Scene.embed_textures.label": "내보낼 때 텍스처 포함",
+        "Scene.show_export_warnings.label": "내보내기 전 경고 표시",
+        "Scene.show_export_warnings.desc": "활성화하면 모델을 내보낼 때 최적화 경고 창이 먼저 표시됩니다.\n비활성화하면 경고 없이 바로 내보냅니다.",
         "Scene.use_custom_mmd_tools_local.label": "커스텀 mmd_tools_local 사용",
         "Scene.debug_translations.label": "Google 번역 디버그",
         "Scene.shapekeycsv.label": "쉐이프키 번역 CSV 내보내기",

@@ -2131,12 +2131,13 @@ class ExportModel(bpy.types.Operator):
                                     break
 
             # Check if a warning should be shown
-            if _meshes_count > max_meshes_light \
-                    or _tris_count > max_tris \
-                    or len(_mat_list) > max_mats \
-                    or len(_broken_shapes) > 0 \
-                    or not _textures_found and Settings.get_embed_textures() \
-                    or len(_eye_meshes_not_named_body) > 0:
+            if Settings.get_show_export_warnings() and (
+                    _meshes_count > max_meshes_light
+                    or _tris_count > max_tris
+                    or len(_mat_list) > max_mats
+                    or len(_broken_shapes) > 0
+                    or not _textures_found and Settings.get_embed_textures()
+                    or len(_eye_meshes_not_named_body) > 0):
                 bpy.ops.cats_importer.display_error('INVOKE_DEFAULT')
                 return {'FINISHED'}
 

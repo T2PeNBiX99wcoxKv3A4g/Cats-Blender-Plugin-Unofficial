@@ -853,6 +853,8 @@
         "Scene.show_mmd_tabs.desc": "mmd_tools_local のタブ「MMD」と「Misc」を表示/非表示にできます",
         "Scene.embed_textures.label": "エクスポート時にテクスチャを埋め込む",
         "Scene.embed_textures.desc": "これを有効にすると、エクスポート時にテクスチャファイルが FBX ファイルに埋め込まれます。\nUnity はこれらのテクスチャを自動的に抽出し、別のフォルダに配置します。\nこれはすべての人に対して機能しない場合がありますが、エクスポートされた FBX ファイルのサイズが増加します",
+        "Scene.show_export_warnings.label": "エクスポート前に警告を表示",
+        "Scene.show_export_warnings.desc": "有効にすると、モデルのエクスポート時に最適化の警告ウィンドウが表示されます。\n無効にすると警告なしで直接エクスポートします。",
         "Scene.ui_lang.label": "Cats 言語",
         "Scene.ui_lang.desc": "Cats インターフェースの言語を選択できます",
         "Scene.use_custom_mmd_tools_local.label": "カスタム mmd_tools_local を使用する",

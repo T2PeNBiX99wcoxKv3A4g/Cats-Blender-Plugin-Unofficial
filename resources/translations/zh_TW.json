@@ -888,6 +888,8 @@
         "Scene.show_mmd_tabs.desc": "可顯示/隱藏 mmd_tools 的 \"MMD\" 和 \"Misc\" 標籤頁",
         "Scene.embed_textures.label": "匯出時嵌入紋理",
         "Scene.embed_textures.desc": "啟用後，紋理檔案將在匯出時嵌入到 FBX 檔案中。\nUnity 將自動提取這些紋理並放入單獨資料夾。\n這可能對某些人無效，並增加匯出的 FBX 檔案大小",
+        "Scene.show_export_warnings.label": "匯出前顯示警告",
+        "Scene.show_export_warnings.desc": "啟用後，匯出模型時會先顯示最佳化警告視窗。\n關閉後將直接匯出，不再每次都提示。",
         "Scene.ui_lang.label": "Cats 語言",
         "Scene.ui_lang.desc": "可選擇 Cats 介面的語言",
         "Scene.debug_translations.label": "除錯 Google 翻譯",

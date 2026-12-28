@@ -36,7 +36,10 @@ class UpdaterPanel(ToolPanel, bpy.types.Panel):
         # General settings
         row = settings_col.row(align=True)
         row.prop(context.scene, 'embed_textures')
-        
+
+        row = settings_col.row(align=True)
+        row.prop(context.scene, 'show_export_warnings')
+
         row = settings_col.row(align=True)
         row.prop(context.scene, 'remove_rigidbodies_joints_global')
         
